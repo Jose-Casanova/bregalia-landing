@@ -34,7 +34,7 @@ export const homeFaq: FaqItem[] = [
     {
         question: "¿Sirve el registro de Bregalia como prueba en un juicio laboral?",
         answer:
-            "Bregalia te da pruebas sólidas: cada fichaje lleva la firma del empleado, cualquier corrección queda en el historial con quién la hizo y cuándo, y los informes exportados son verificables. Si un trabajador discute sus horas, puedes enseñar qué se registró y si se cambió algo. El registro protege a las dos partes, y la valoración final de la prueba siempre corresponde al juez.",
+            "Bregalia te da pruebas sólidas: la firma del empleado, un historial en el que cualquier corrección queda registrada con quién la hizo y cuándo, e informes exportados verificables. Si un trabajador discute sus horas, puedes enseñar qué se registró y si se cambió algo. El registro protege a las dos partes, y la valoración final de la prueba siempre corresponde al juez.",
     },
     {
         question: "¿Qué hago si la Inspección de Trabajo me pide el registro?",
