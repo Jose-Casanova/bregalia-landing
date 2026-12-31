@@ -10,6 +10,7 @@ import { AllMeasured } from "@/components/sections/AllMeasured";
 import { Pricing } from "@/components/sections/Pricing";
 import { PaperObjection } from "@/components/sections/PaperObjection";
 import { Footer } from "@/components/layout/Footer";
+import { Comparison } from "@/components/sections/Comparison";
 import { Faq } from "@/components/sections/Faq";
 import { HomeStructuredData } from "@/components/seo/StructuredData";
 
@@ -26,6 +27,7 @@ export default function Home() {
       <Compliance />
       <Regulations />
       <PaperObjection />
+      <Comparison />
       <Pricing />
       <Faq />
       <Contact />
