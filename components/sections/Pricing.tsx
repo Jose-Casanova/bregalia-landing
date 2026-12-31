@@ -37,6 +37,7 @@ export function Pricing() {
                                     <span className="text-slate-500 text-sm block">Desde</span>
                                     <span className="text-5xl font-bold font-heading text-slate-900">25 €</span>
                                     <span className="text-slate-600"> /mes</span>
+                                    <span className="text-slate-500 text-sm block">Impuestos no incluidos (IVA o IGIC)</span>
                                     <span className="text-slate-600 block mt-1">para hasta 5 personas, con todas las funciones</span>
                                 </p>
                                 <p className="text-slate-600 leading-relaxed mb-4">

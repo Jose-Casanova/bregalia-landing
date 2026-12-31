@@ -54,9 +54,16 @@ export function HomeStructuredData() {
             "@type": "Offer",
             price: "25",
             priceCurrency: "EUR",
+            priceSpecification: {
+                "@type": "UnitPriceSpecification",
+                price: "25",
+                priceCurrency: "EUR",
+                unitText: "MONTH",
+                valueAddedTaxIncluded: false,
+            },
             url: `${SITE_URL}/#precios`,
             description:
-                "Cuota base mensual para hasta 5 personas con todas las funciones. Para equipos más grandes, el precio sube por bloques.",
+                "Cuota base mensual, impuestos no incluidos (IVA o IGIC), para hasta 5 personas con todas las funciones. Para equipos más grandes, el precio sube por bloques.",
         },
         featureList: [
             "Fichaje desde móvil, tablet u ordenador",

@@ -24,7 +24,7 @@ export const homeFaq: FaqItem[] = [
     {
         question: "¿Cuánto cuesta Bregalia?",
         answer:
-            "Hay un único plan con todo incluido. La cuota base es de 25 € al mes para hasta 5 personas, con todas las funciones. Si tu equipo es más grande, el precio sube por bloques y el coste por persona baja: de 5 € por persona en la cuota base hasta alrededor de 1 € en las plantillas más grandes. Pago mensual o anual y sin permanencia.",
+            "Hay un único plan con todo incluido. La cuota base es de 25 € al mes, impuestos no incluidos (IVA o IGIC), para hasta 5 personas, con todas las funciones. Si tu equipo es más grande, el precio sube por bloques y el coste por persona baja: de 5 € por persona en la cuota base hasta alrededor de 1 € en las plantillas más grandes. Pago mensual o anual y sin permanencia.",
     },
     {
         question: "¿Cómo protege Bregalia los fichajes?",
