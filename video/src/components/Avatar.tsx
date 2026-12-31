@@ -71,7 +71,7 @@ export const Avatar: React.FC = () => {
     const height = interpolate(full, [0, 1], [BUBBLE.size, H]);
     const left = interpolate(full, [0, 1], [W - BUBBLE.right - BUBBLE.size, 0]);
     const top = interpolate(full, [0, 1], [H - BUBBLE.bottom - BUBBLE.size, 0]);
-    const vw = interpolate(full, [0, 1], [BUBBLE.size * 3.2, W]);
+    const vw = interpolate(full, [0, 1], [BUBBLE.size * 3.6, W]);
     const radius = interpolate(full, [0, 1], [BUBBLE.size / 2, 0]);
 
     return (
@@ -89,14 +89,14 @@ export const Avatar: React.FC = () => {
                 boxShadow: full < 0.98 ? "0 16px 40px rgba(15,23,42,0.28)" : "none",
             }}
         >
-            {/* En la burbuja el vídeo se amplía para que la cara la llene (la cara suele estar al 35 % de alto). */}
+            {/* En la burbuja el vídeo se amplía para que la cara la llene (en el de HeyGen la cara está al 22 % de alto). */}
             <div
                 style={{
                     position: "absolute",
                     width: vw,
                     height: vw * (9 / 16),
                     left: (size - vw) / 2,
-                    top: interpolate(full, [0, 1], [BUBBLE.size / 2 - vw * (9 / 16) * 0.35, 0]),
+                    top: interpolate(full, [0, 1], [BUBBLE.size / 2 - vw * (9 / 16) * 0.22, 0]),
                 }}
             >
                 {AVATAR_SRC ? (

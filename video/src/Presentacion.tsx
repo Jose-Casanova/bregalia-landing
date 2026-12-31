@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, useCurrentFrame } from "remotion";
 import { Building2, Coffee, FileSearch, Gavel, Landmark, Laptop, Monitor, Smartphone, Users } from "lucide-react";
-import { GRABACIONES as G, SCENES } from "./config";
+import { CORTES, GRABACIONES as G, MARCAS, SCENES } from "./config";
 import { Avatar } from "./components/Avatar";
 import { Background, BrowserShot, Caption, Card, Logo, LogoBadge, Phone, Title, useIn } from "./components/ui";
 import { C, body, heading } from "./theme";
@@ -29,11 +29,11 @@ const Problema = () => (
     <Center style={{ justifyContent: "center", paddingBottom: 200 }}>
         <Title text="El papel es gratis…" />
         <div style={{ height: 10 }} />
-        <Title text="…hasta el día que *lo *necesitas." delay={60} />
+        <Title text="…hasta el día que *lo *necesitas." delay={MARCAS.problemaLinea2} />
         <div style={{ display: "flex", gap: 28, marginTop: 70 }}>
-            <Card icon={<Landmark size={34} />} title="Inspección de Trabajo" delay={120} width={560} />
-            <Card icon={<FileSearch size={34} />} title="Reclamación de horas" delay={135} width={540} />
-            <Card icon={<Gavel size={34} />} title="Juicio laboral" delay={150} width={400} />
+            <Card icon={<Landmark size={34} />} title="Inspección de Trabajo" delay={MARCAS.tarjetas[0]} width={560} />
+            <Card icon={<FileSearch size={34} />} title="Reclamación de horas" delay={MARCAS.tarjetas[1]} width={540} />
+            <Card icon={<Gavel size={34} />} title="Juicio laboral" delay={MARCAS.tarjetas[2]} width={400} />
         </div>
     </Center>
 );
@@ -82,9 +82,9 @@ const Fichar = () => (
         <div>
             <Title text="Fichar, en *un *segundo." size={90} delay={10} />
             <div style={{ display: "flex", gap: 18, marginTop: 44 }}>
-                <Chip icon={<Smartphone size={28} />} text="Móvil" delay={45} />
-                <Chip icon={<Laptop size={28} />} text="Ordenador" delay={55} />
-                <Chip icon={<Monitor size={28} />} text="Kiosco" delay={65} />
+                <Chip icon={<Smartphone size={28} />} text="Móvil" delay={MARCAS.fichajes[0]} />
+                <Chip icon={<Laptop size={28} />} text="Ordenador" delay={MARCAS.fichajes[1]} />
+                <Chip icon={<Monitor size={28} />} text="Kiosco" delay={MARCAS.fichajes[2]} />
             </div>
         </div>
     </AbsoluteFill>
@@ -93,8 +93,8 @@ const Fichar = () => (
 // Escena 5 · Corregir un olvido: solicitud, firma e historial.
 const Corregir = () => {
     const d = SCENES.corregir.dur;
-    const a = Math.round(d * 0.36);
-    const b = Math.round(d * 0.34);
+    const a = CORTES.corregir[0];
+    const b = CORTES.corregir[1] - CORTES.corregir[0];
     return (
         <>
             <Sequence durationInFrames={a}>
@@ -118,7 +118,7 @@ const Corregir = () => {
 // Escena 6 · Informes verificables y acceso de la Inspección.
 const Informes = () => {
     const d = SCENES.informes.dur;
-    const a = Math.round(d / 2);
+    const a = CORTES.informes[0];
     return (
         <>
             <Sequence durationInFrames={a}>
