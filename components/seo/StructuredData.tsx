@@ -50,6 +50,14 @@ export function HomeStructuredData() {
         description:
             "Software de control horario para pymes: fichaje desde el móvil, registro de jornada protegido con blockchain e informes para la Inspección de Trabajo.",
         publisher: { "@id": `${SITE_URL}/#organization` },
+        offers: {
+            "@type": "Offer",
+            price: "25",
+            priceCurrency: "EUR",
+            url: `${SITE_URL}/#precios`,
+            description:
+                "Cuota base mensual para hasta 5 personas con todas las funciones. Para equipos más grandes, el precio sube por bloques.",
+        },
         featureList: [
             "Fichaje desde móvil, tablet u ordenador",
             "Registro de jornada sellado con blockchain",
