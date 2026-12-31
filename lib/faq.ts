@@ -32,6 +32,11 @@ export const homeFaq: FaqItem[] = [
             "Cada fichaje queda sellado con tecnología blockchain y cualquier corrección deja constancia de quién la hizo y cuándo. Así puedes demostrar ante la Inspección o en un juicio que el registro no se ha manipulado.",
     },
     {
+        question: "¿Sirve el registro de Bregalia como prueba en un juicio laboral?",
+        answer:
+            "Bregalia te da pruebas sólidas: cada fichaje lleva la firma del empleado, cualquier corrección queda en el historial con quién la hizo y cuándo, y los informes exportados son verificables. Si un trabajador discute sus horas, puedes enseñar qué se registró y si se cambió algo. El registro protege a las dos partes, y la valoración final de la prueba siempre corresponde al juez.",
+    },
+    {
         question: "¿Qué hago si la Inspección de Trabajo me pide el registro?",
         answer:
             "Con Bregalia generas en segundos el informe de jornadas del periodo que te pidan, listo para entregar. Cada informe lleva un código único: con él, Bregalia compara el PDF con la copia que guardó al exportarlo y detecta si alguien ha cambiado algún dato.",

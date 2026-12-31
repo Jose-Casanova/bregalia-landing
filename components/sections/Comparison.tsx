@@ -53,7 +53,9 @@ export function Comparison() {
                             No todos los sistemas de control horario son iguales
                         </h2>
                         <p className="text-lg text-slate-600 leading-relaxed">
-                            Fichar es fácil. Lo difícil es poder demostrar, años después, que tus registros son fiables.
+                            Fichar es fácil. Lo difícil es poder demostrar, años después, que tus registros son fiables: ante
+                            una inspección, una auditoría o un juicio laboral en el que alguien diga que las horas se
+                            cambiaban a mano.
                         </p>
                     </div>
                 </MotionDiv>
