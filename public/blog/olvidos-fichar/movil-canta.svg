@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Un móvil sonriente canta para recordar el fichaje">
+  <rect width="800" height="450" rx="24" fill="#EAF3F5"/>
+  <g transform="rotate(-8 400 220)">
+    <rect x="320" y="60" width="160" height="300" rx="28" fill="#333"/>
+    <rect x="332" y="82" width="136" height="256" rx="14" fill="#93278f"/>
+    <circle cx="372" cy="170" r="12" fill="#fff"/><circle cx="428" cy="170" r="12" fill="#fff"/>
+    <circle cx="375" cy="172" r="6" fill="#333"/><circle cx="431" cy="172" r="6" fill="#333"/>
+    <ellipse cx="400" cy="225" rx="26" ry="20" fill="#5B0F58"/>
+    <ellipse cx="400" cy="235" rx="14" ry="8" fill="#E57373"/>
+    <circle cx="352" cy="205" r="10" fill="#C77DC4"/><circle cx="448" cy="205" r="10" fill="#C77DC4"/>
+    <text x="400" y="318" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">8:00 · ¡A fichar!</text>
+  </g>
+  <!-- notas -->
+  <g fill="#F59E0B">
+    <circle cx="210" cy="150" r="14"/><rect x="220" y="90" width="6" height="62"/><path d="M220 90 q30 6 30 30 q-10 -16 -30 -14z"/>
+    <circle cx="600" cy="120" r="14"/><rect x="610" y="60" width="6" height="62"/>
+    <circle cx="650" cy="110" r="14"/><rect x="660" y="50" width="6" height="62"/><rect x="610" y="50" width="56" height="10"/>
+    <circle cx="170" cy="300" r="12"/><rect x="179" y="248" width="5" height="54"/>
+    <circle cx="640" cy="290" r="12"/><rect x="649" y="238" width="5" height="54"/><path d="M649 238 q26 6 26 26 q-8 -14 -26 -12z"/>
+  </g>
+  <text x="200" y="230" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#678e9b" transform="rotate(-10 200 230)">tirori-ficha</text>
+  <text x="620" y="200" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#678e9b" transform="rotate(8 620 200)">¡ficha, ficha!</text>
+  <text x="400" y="420" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#3E5F69">Cuanto más gracioso el sonido, más se recuerda</text>
+</svg>

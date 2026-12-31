@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Un sensor de movimiento enciende una bombilla al paso de un trabajador">
+  <rect width="800" height="450" rx="24" fill="#FFF6E5"/>
+  <rect x="0" y="370" width="800" height="80" fill="#F3E0BD"/>
+  <!-- pared y sensor -->
+  <rect x="70" y="60" width="110" height="20" rx="6" fill="#fff" stroke="#678e9b" stroke-width="4"/>
+  <path d="M85 80 a40 40 0 0 0 80 0 z" fill="#fff" stroke="#678e9b" stroke-width="4"/>
+  <path d="M100 82 a25 25 0 0 0 50 0" stroke="#C9D7DB" stroke-width="3" fill="none"/>
+  <path d="M112 82 a13 13 0 0 0 26 0" stroke="#C9D7DB" stroke-width="3" fill="none"/>
+  <circle cx="160" cy="70" r="5" fill="#E53935"/>
+  <g stroke="#93278f" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7">
+    <path d="M180 90 q20 10 0 20"/><path d="M200 78 q32 22 0 44"/><path d="M220 66 q44 34 0 68"/>
+  </g>
+  <!-- bombilla -->
+  <g transform="translate(560 60)">
+    <circle cx="60" cy="70" r="80" fill="#F59E0B" opacity="0.18"/>
+    <path d="M60 10 a50 50 0 0 1 30 90 v20 h-60 v-20 a50 50 0 0 1 30 -90z" fill="#FFD54F" stroke="#F59E0B" stroke-width="4"/>
+    <rect x="34" y="122" width="52" height="12" rx="4" fill="#9E9E9E"/><rect x="38" y="138" width="44" height="10" rx="4" fill="#9E9E9E"/>
+    <circle cx="45" cy="62" r="6" fill="#333"/><circle cx="75" cy="62" r="6" fill="#333"/>
+    <path d="M44 82 q16 14 32 0" stroke="#333" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g stroke="#F59E0B" stroke-width="5" stroke-linecap="round"><path d="M-20 60 h-20"/><path d="M140 60 h20"/><path d="M60 -10 v-20"/><path d="M0 0 l-14 -14"/><path d="M120 0 l14 -14"/></g>
+  </g>
+  <rect x="420" y="250" width="250" height="60" rx="18" fill="#fff" stroke="#F59E0B" stroke-width="3"/>
+  <text x="545" y="289" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="24" font-weight="800" fill="#8A5A00">¡Hola! ¿Fichamos?</text>
+  <!-- trabajador caminando -->
+  <g transform="translate(250 160)">
+    <circle cx="40" cy="30" r="30" fill="#8D5524"/>
+    <path d="M12 20 q28 -36 56 0 q-10 -12 -28 -12 q-18 0 -28 12z" fill="#111"/>
+    <circle cx="32" cy="30" r="4" fill="#fff"/><circle cx="52" cy="30" r="4" fill="#fff"/>
+    <path d="M30 46 q12 10 24 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="12" y="62" width="58" height="96" rx="18" fill="#678e9b"/>
+    <path d="M66 82 l30 20 M16 82 l-26 30" stroke="#678e9b" stroke-width="14" stroke-linecap="round"/>
+    <path d="M30 156 l-20 50 M52 156 l26 48" stroke="#3E4A61" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="420" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#8A5A00">Solo detecta movimiento: sin cámaras ni datos personales</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Una taquilla cerrada que pide fichar antes de abrirse">
+  <rect width="800" height="450" rx="24" fill="#F6EEF6"/>
+  <rect x="0" y="380" width="800" height="70" fill="#E7D3E6"/>
+  <!-- taquillas -->
+  <rect x="250" y="60" width="130" height="320" rx="8" fill="#87AAB5"/>
+  <rect x="390" y="60" width="130" height="320" rx="8" fill="#678e9b"/>
+  <g fill="#5A7C87"><rect x="275" y="80" width="80" height="8" rx="4"/><rect x="275" y="96" width="80" height="8" rx="4"/><rect x="415" y="80" width="80" height="8" rx="4"/><rect x="415" y="96" width="80" height="8" rx="4"/></g>
+  <!-- cara taquilla -->
+  <circle cx="430" cy="170" r="8" fill="#fff"/><circle cx="480" cy="170" r="8" fill="#fff"/>
+  <circle cx="432" cy="172" r="4" fill="#333"/><circle cx="482" cy="172" r="4" fill="#333"/>
+  <path d="M420 152 l22 8 M490 152 l-22 8" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+  <path d="M438 205 q17 10 34 0" stroke="#333" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- candado -->
+  <path d="M440 250 v-16 a15 15 0 0 1 30 0 v16" stroke="#F59E0B" stroke-width="7" fill="none"/>
+  <rect x="430" y="250" width="50" height="40" rx="8" fill="#F59E0B"/>
+  <circle cx="455" cy="268" r="5" fill="#8A5A00"/>
+  <!-- manga de chaqueta asomando -->
+  <path d="M520 300 q40 0 50 30 l-14 8 q-12 -20 -36 -20z" fill="#93278f"/>
+  <!-- bocadillo -->
+  <rect x="545" y="70" width="230" height="110" rx="20" fill="#fff" stroke="#678e9b" stroke-width="3"/>
+  <path d="M560 178 l-30 20 l50 -20 z" fill="#fff" stroke="#678e9b" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="556" y="174" width="30" height="6" fill="#fff"/>
+  <text x="660" y="115" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="21" font-weight="800" fill="#3E5F69">Primero fichas,</text>
+  <text x="660" y="145" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="21" font-weight="800" fill="#3E5F69">luego te doy</text>
+  <text x="660" y="172" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="21" font-weight="800" fill="#3E5F69">la chaqueta</text>
+  <!-- trabajador con frío -->
+  <g transform="translate(90 170)">
+    <circle cx="40" cy="30" r="30" fill="#F2C9A0"/>
+    <path d="M10 26 q30 -44 60 0 q-6 -18 -30 -18 q-24 0 -30 18z" fill="#B5651D"/>
+    <path d="M26 30 h10 M46 30 h10" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+    <path d="M28 48 q12 -8 24 0" stroke="#333" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="12" y="62" width="58" height="100" rx="18" fill="#fff" stroke="#ccc" stroke-width="2"/>
+    <path d="M18 90 l40 30 M62 90 l-40 30" stroke="#F2C9A0" stroke-width="14" stroke-linecap="round"/>
+    <path d="M30 160 l-4 40 M52 160 l4 40" stroke="#3E4A61" stroke-width="14" stroke-linecap="round"/>
+    <text x="-60" y="40" font-family="Outfit, Inter, Arial, sans-serif" font-size="20" fill="#4FC3F7">brrr</text>
+  </g>
+  <text x="400" y="425" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#6E1D6B">Nadie se va sin sus cosas… ni sin fichar</text>
+</svg>
