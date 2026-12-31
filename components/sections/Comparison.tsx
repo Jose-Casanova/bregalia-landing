@@ -14,10 +14,10 @@ type Row = {
 
 const rows: Row[] = [
     { label: "Fichaje en el momento, desde el móvil o el ordenador", paper: "no", paperNote: "Se rellena después", basic: "si", bregalia: "si" },
-    { label: "Historial de quién cambia un fichaje y cuándo", paper: "no", basic: "depende", bregalia: "si" },
-    { label: "Firma del empleado", paper: "si", paperNote: "A mano", basic: "depende", bregalia: "si" },
+    { label: "Correcciones con doble firma: una parte propone el cambio y la otra lo firma", paper: "no", paperNote: "Tachón o típex", basic: "depende", bregalia: "si" },
+    { label: "Se guardan el registro original y el corregido, sin poder borrar ninguno", paper: "no", basic: "depende", bregalia: "si" },
     { label: "Horas extra, pausas y vacaciones calculadas solas", paper: "no", basic: "depende", bregalia: "si" },
-    { label: "Acceso para la Inspección de Trabajo", paper: "no", paperNote: "Buscar y fotocopiar", basic: "depende", bregalia: "si" },
+    { label: "Consulta para la empresa, el trabajador, sus representantes y la Inspección", paper: "no", paperNote: "Buscar y fotocopiar", basic: "depende", bregalia: "si" },
     { label: "Datos cifrados", paper: "no", basic: "depende", bregalia: "si" },
     { label: "Fichajes sellados con blockchain", paper: "no", basic: "depende", basicNote: "Poco habitual", bregalia: "si" },
     { label: "Informes verificables con código propio", paper: "no", basic: "depende", basicNote: "Poco habitual", bregalia: "si" },
