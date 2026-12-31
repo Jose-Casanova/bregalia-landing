@@ -76,7 +76,7 @@ export function Features() {
                 <MotionDiv>
                     <div className="text-center max-w-3xl mx-auto mb-16">
                         <h2 className="text-3xl md:text-5xl font-bold font-heading mb-6">
-                            Todo lo que necesitas para tu equipo
+                            Todo lo que necesitas para el control horario de tu equipo
                         </h2>
                         <p className="text-slate-600 text-lg">
                             Una suite completa de herramientas diseñadas para ahorrar tiempo y

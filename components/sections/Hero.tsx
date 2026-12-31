@@ -13,6 +13,9 @@ export function Hero() {
             <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
                 <MotionDiv delay={0.2}>
                     <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold font-heading mb-6 tracking-tight">
+                        <span className="block text-sm md:text-base font-semibold uppercase tracking-wider text-primary mb-6">
+                            Control horario y registro de jornada para pymes
+                        </span>
                         Tu equipo, tu seguridad, <br />
                         <span className="text-gradient">bajo control.</span>
                     </h1>

@@ -15,9 +15,9 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Bregalia | Control Horario y Gestión de Equipos",
-  description: "La solución completa para el registro de jornada, gestión de turnos y cumplimiento normativo. Simple, potente y legal.",
-  keywords: ["control horario", "registro de jornada", "gestión de equipos", "recursos humanos", "cumplimiento normativo", "fichaje digital"],
+  title: "Control horario para pymes y registro de jornada | Bregalia",
+  description: "Software de control horario para pequeñas y medianas empresas: fichaje desde el móvil, registro de jornada protegido con blockchain e informes para la Inspección. Un solo plan con todo incluido.",
+  keywords: ["control horario", "control horario pymes", "software control horario", "registro de jornada", "fichaje móvil", "gestión de equipos", "recursos humanos", "cumplimiento normativo", "fichaje digital"],
   authors: [{ name: "Bregalia" }],
   creator: "Bregalia",
   publisher: "Bregalia",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
-    title: "Bregalia | Control Horario y Gestión de Equipos",
-    description: "La solución completa para el registro de jornada, gestión de turnos y cumplimiento normativo. Simple, potente y legal.",
+    title: "Control horario para pymes y registro de jornada | Bregalia",
+    description: "Software de control horario para pequeñas y medianas empresas: fichaje desde el móvil, registro de jornada protegido con blockchain e informes para la Inspección. Un solo plan con todo incluido.",
     url: "https://bregalia.es",
     siteName: "Bregalia",
     locale: "es_ES",
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bregalia | Control Horario y Gestión de Equipos",
-    description: "La solución completa para el registro de jornada, gestión de turnos y cumplimiento normativo. Simple, potente y legal.",
+    title: "Control horario para pymes y registro de jornada | Bregalia",
+    description: "Software de control horario para pequeñas y medianas empresas: fichaje desde el móvil, registro de jornada protegido con blockchain e informes para la Inspección. Un solo plan con todo incluido.",
   },
   robots: {
     index: true,

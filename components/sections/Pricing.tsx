@@ -33,16 +33,23 @@ export function Pricing() {
                                 <h3 className="text-2xl font-bold font-heading text-slate-900 mb-4">
                                     Un precio que crece contigo
                                 </h3>
+                                <p className="mb-4">
+                                    <span className="text-slate-500 text-sm block">Desde</span>
+                                    <span className="text-5xl font-bold font-heading text-slate-900">25 €</span>
+                                    <span className="text-slate-600"> /mes</span>
+                                    <span className="text-slate-500 text-sm block">Impuestos no incluidos (IVA o IGIC)</span>
+                                    <span className="text-slate-600 block mt-1">para hasta 5 personas, con todas las funciones</span>
+                                </p>
                                 <p className="text-slate-600 leading-relaxed mb-4">
-                                    La cuota de entrada ya cubre equipos de hasta 6 o 7 personas. Si tu empresa crece,
-                                    pasas al siguiente tramo sin cambiar de producto.
+                                    Si tu equipo es más grande, el precio sube por bloques y cada persona te cuesta menos:
+                                    de 5 € por persona en la cuota base hasta alrededor de 1 € en las plantillas más grandes.
                                 </p>
                                 <p className="text-slate-600 leading-relaxed mb-8">
                                     Pago mensual o anual y sin permanencia.
                                 </p>
                                 <a href="#contact" className="contents">
                                     <Button size="lg" className="rounded-full w-full md:w-auto">
-                                        Pide tu precio
+                                        Calcula tu precio
                                     </Button>
                                 </a>
                             </div>
