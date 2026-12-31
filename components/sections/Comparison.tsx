@@ -14,7 +14,7 @@ type Row = {
 
 const rows: Row[] = [
     { label: "Fichaje en el momento, desde el móvil o el ordenador", paper: "no", paperNote: "Se rellena después", basic: "si", bregalia: "si" },
-    { label: "Correcciones con acuerdo de las dos partes: una propone el cambio y la otra lo firma", paper: "no", paperNote: "Tachón o típex", basic: "depende", bregalia: "si" },
+    { label: "Correcciones con acuerdo: la empresa solicita el cambio y el trabajador lo aprueba con su firma", paper: "no", paperNote: "Tachón o típex", basic: "depende", bregalia: "si" },
     { label: "Se guardan el registro original y el corregido, sin poder borrar ninguno", paper: "no", basic: "depende", bregalia: "si" },
     { label: "Horas extra, pausas y vacaciones calculadas solas", paper: "no", basic: "depende", bregalia: "si" },
     { label: "Consulta para la empresa, el trabajador, sus representantes y la Inspección", paper: "no", paperNote: "Buscar y fotocopiar", basic: "depende", bregalia: "si" },

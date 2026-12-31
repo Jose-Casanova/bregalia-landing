@@ -29,12 +29,12 @@ export const homeFaq: FaqItem[] = [
     {
         question: "¿Cómo protege Bregalia los fichajes?",
         answer:
-            "Cada fichaje queda sellado con tecnología blockchain y los datos van cifrados. Nadie puede cambiar un fichaje por su cuenta, ni la empresa ni el trabajador: una corrección necesita que una parte la proponga y la otra la firme, y se guardan el original y el corregido.",
+            "Cada fichaje queda sellado con tecnología blockchain y los datos van cifrados. Nadie puede cambiar un fichaje por su cuenta, ni la empresa ni el trabajador: para corregir un fichaje, la empresa envía la solicitud y el trabajador la aprueba con su firma. Se guardan el original y el corregido.",
     },
     {
         question: "¿Sirve el registro de Bregalia como prueba en un juicio laboral?",
         answer:
-            "Bregalia te da pruebas sólidas. Un fichaje solo se puede corregir de mutuo acuerdo: una parte propone el cambio y la otra lo firma. Se conservan el registro original y el corregido, ninguno se puede borrar, y la empresa, el trabajador, sus representantes y la Inspección pueden consultarlos. Además, los informes exportados son verificables. Si alguien discute sus horas, puedes enseñar qué se registró, qué se cambió y quién lo aceptó. El registro protege a las dos partes, y la valoración final de la prueba siempre corresponde al juez.",
+            "Bregalia te da pruebas sólidas. Un fichaje solo se puede corregir de mutuo acuerdo: la empresa envía la solicitud de cambio y el trabajador la aprueba con su firma, que queda registrada. Se conservan el registro original y el corregido, ninguno se puede borrar, y la empresa, el trabajador, sus representantes y la Inspección pueden consultarlos. Además, los informes exportados son verificables. Si alguien discute sus horas, puedes enseñar qué se registró, qué se cambió y quién lo aceptó. El registro protege a las dos partes, y la valoración final de la prueba siempre corresponde al juez.",
     },
     {
         question: "¿Qué hago si la Inspección de Trabajo me pide el registro?",
