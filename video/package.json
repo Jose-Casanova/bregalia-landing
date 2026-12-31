@@ -1,0 +1,24 @@
+{
+  "name": "bregalia-video",
+  "private": true,
+  "description": "Vídeo de presentación de Bregalia (Remotion). Proyecto aparte de la web.",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Presentacion out/bregalia-presentacion.mp4",
+    "poster": "remotion still Presentacion out/bregalia-presentacion.jpg --frame=1530"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.553",
+    "@remotion/fonts": "^4.0.553",
+    "lucide-react": "^1.98.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.553"
+  },
+  "devDependencies": {
+    "@fontsource/inter": "^6.0.2",
+    "@fontsource/outfit": "^6.0.1",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
