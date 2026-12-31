@@ -86,8 +86,9 @@ export function Comparison() {
                 </div>
 
                 <p className="max-w-4xl mx-auto mt-6 text-sm text-slate-500 leading-relaxed">
-                    Informes verificables: cada informe que exportas desde Bregalia lleva un código de verificación que
-                    queda registrado en la app, para comprobar que el documento corresponde a un informe original.
+                    Informes verificables: al exportar un informe, Bregalia guarda una copia y le pone un código único. Con
+                    ese código, la app localiza la copia y la compara con el PDF: si alguien ha cambiado cualquier dato del
+                    documento, se detecta.
                 </p>
             </div>
         </section>

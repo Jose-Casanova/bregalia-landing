@@ -34,6 +34,6 @@ export const homeFaq: FaqItem[] = [
     {
         question: "¿Qué hago si la Inspección de Trabajo me pide el registro?",
         answer:
-            "Con Bregalia generas en segundos el informe de jornadas del periodo que te pidan, listo para entregar. Cada informe lleva un código de verificación registrado en la app, que permite comprobar que el documento es el original.",
+            "Con Bregalia generas en segundos el informe de jornadas del periodo que te pidan, listo para entregar. Cada informe lleva un código único: con él, Bregalia compara el PDF con la copia que guardó al exportarlo y detecta si alguien ha cambiado algún dato.",
     },
 ];
