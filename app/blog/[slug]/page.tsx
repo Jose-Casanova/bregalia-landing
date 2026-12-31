@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import remarkGfm from "remark-gfm";
+import rehypeSlug from "rehype-slug";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { CallToAction } from "@/components/blog/CallToAction";
@@ -64,6 +65,7 @@ export default async function BlogPostPage({ params }: Props) {
         datePublished: post.date,
         dateModified: post.updated ?? post.date,
         inLanguage: "es-ES",
+        image: `${SITE_URL}/opengraph-image.png`,
         mainEntityOfPage: `${SITE_URL}/blog/${post.slug}`,
         author: { "@type": "Organization", name: "Bregalia", url: SITE_URL },
         publisher: {
@@ -121,7 +123,7 @@ export default async function BlogPostPage({ params }: Props) {
                         <MDXRemote
                             source={post.content}
                             components={{ CallToAction }}
-                            options={{ mdxOptions: { remarkPlugins: [remarkGfm] } }}
+                            options={{ mdxOptions: { remarkPlugins: [remarkGfm], rehypePlugins: [rehypeSlug] } }}
                         />
                     </div>
                 </article>

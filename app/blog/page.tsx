@@ -6,9 +6,9 @@ import { Footer } from "@/components/layout/Footer";
 import { formatDate, getAllPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
-    title: "Guía de Control Horario y Registro de Jornada | Blog de Bregalia",
+    title: "Blog de Bregalia: fichaje, Inspección de Trabajo y normativa laboral",
     description:
-        "Guías prácticas sobre el registro de jornada obligatorio, sanciones de la Inspección de Trabajo, conservación de registros y gestión de turnos para empresas.",
+        "Artículos prácticos para empresas sobre fichaje, sanciones de la Inspección de Trabajo, conservación de registros, privacidad y novedades de la normativa laboral.",
     alternates: {
         canonical: "/blog",
     },
@@ -25,13 +25,21 @@ export default function BlogPage() {
                 <div className="mb-10 text-center md:text-left">
                     <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider mb-4">
                         <BookOpen className="w-4 h-4" />
-                        Guía legal
+                        Blog
                     </div>
                     <h1 className="text-3xl md:text-4xl font-extrabold font-heading text-slate-900 tracking-tight mb-4">
-                        Control horario y registro de jornada
+                        Blog sobre fichaje y normativa laboral
                     </h1>
                     <p className="text-slate-600 text-base md:text-lg leading-relaxed">
-                        Todo lo que una empresa necesita saber para cumplir con la normativa laboral de registro horario.
+                        Artículos prácticos para cumplir con la normativa sin complicarte. Si empiezas de cero, lee primero nuestra{" "}
+                        <Link href="/blog/registro-de-jornada-obligatorio" className="text-primary font-medium underline underline-offset-2">
+                            guía completa del registro de jornada
+                        </Link>
+                        , o descubre cómo funciona el{" "}
+                        <Link href="/" className="text-primary font-medium underline underline-offset-2">
+                            control horario de Bregalia
+                        </Link>
+                        .
                     </p>
                 </div>
 

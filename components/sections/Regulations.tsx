@@ -8,6 +8,7 @@ import {
     AlertTriangle,
     CheckCircle2
 } from "lucide-react";
+import Link from "next/link";
 import { MotionDiv } from "@/components/ui/MotionDiv";
 
 interface RegulationItem {
@@ -31,7 +32,7 @@ export function Regulations() {
         },
         {
             title: "Digitalización y Novedades",
-            description: "Aunque el papel se ha permitido, se tiende hacia sistemas digitales homologados que aseguren la inalterabilidad. Se prevé que la normativa exija registros detallados de pausas, horas extras y adaptaciones de jornada.",
+            description: "Hoy el papel sigue permitido si es fiable. El borrador del nuevo real decreto, aún sin aprobar, apunta al registro digital, con pausas, horas extra y trazabilidad de los cambios.",
             icon: Smartphone,
         },
         {
@@ -67,8 +68,8 @@ export function Regulations() {
                             <span>Normativa Vigente</span>
                         </div>
                         <h2 className="text-3xl md:text-5xl font-bold font-heading mb-6">
-                            Aspectos Clave de la Normativa <br />
-                            <span className="text-blue-600">(2025-2026)</span>
+                            Registro de jornada: <br />
+                            <span className="text-blue-600">lo que exige la ley</span>
                         </h2>
                     </div>
                 </MotionDiv>
@@ -100,6 +101,18 @@ export function Regulations() {
                         </MotionDiv>
                     ))}
                 </div>
+
+                <p className="mt-12 text-center text-slate-600 text-lg">
+                    ¿Quieres el detalle? Lee nuestra{" "}
+                    <Link href="/blog/registro-de-jornada-obligatorio" className="text-blue-600 font-medium underline underline-offset-2">
+                        guía completa del registro de jornada
+                    </Link>{" "}
+                    y{" "}
+                    <Link href="/blog/registro-horario-digital-obligatorio" className="text-blue-600 font-medium underline underline-offset-2">
+                        en qué punto está el registro digital obligatorio
+                    </Link>
+                    .
+                </p>
 
                 <MotionDiv delay={0.4}>
                     <div className="mt-16 max-w-4xl mx-auto">

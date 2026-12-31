@@ -10,10 +10,13 @@ import { AllMeasured } from "@/components/sections/AllMeasured";
 import { Pricing } from "@/components/sections/Pricing";
 import { PaperObjection } from "@/components/sections/PaperObjection";
 import { Footer } from "@/components/layout/Footer";
+import { Faq } from "@/components/sections/Faq";
+import { HomeStructuredData } from "@/components/seo/StructuredData";
 
 export default function Home() {
   return (
     <main className="min-h-screen bg-background text-foreground overflow-x-hidden selection:bg-primary/30">
+      <HomeStructuredData />
       <Navbar />
       <Hero />
       <SmallBusiness />
@@ -24,6 +27,7 @@ export default function Home() {
       <Regulations />
       <PaperObjection />
       <Pricing />
+      <Faq />
       <Contact />
 
       {/* Simple Footer */}
